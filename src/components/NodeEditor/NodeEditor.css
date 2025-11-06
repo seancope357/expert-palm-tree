@@ -1,0 +1,111 @@
+.node-editor-container {
+  background: #1e1e1e;
+  border-radius: 8px;
+  padding: 16px;
+  margin: 8px;
+  display: flex;
+  flex-direction: column;
+  height: 600px;
+}
+
+.node-editor-header {
+  margin-bottom: 12px;
+}
+
+.node-editor-header h3 {
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 4px 0;
+}
+
+.node-editor-subtitle {
+  color: #888;
+  font-size: 12px;
+  margin: 0;
+}
+
+.node-editor-canvas {
+  flex: 1;
+  background: #0a0a0a;
+  border-radius: 6px;
+  border: 1px solid #333;
+  overflow: hidden;
+}
+
+.node-editor-info {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid #333;
+}
+
+.node-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: #888;
+}
+
+.legend-color {
+  width: 16px;
+  height: 16px;
+  border-radius: 3px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* React Flow customization */
+.react-flow__node {
+  border-radius: 6px;
+  padding: 10px 16px;
+  font-weight: 500;
+  font-size: 13px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+.react-flow__edge-path {
+  stroke-width: 2;
+}
+
+.react-flow__handle {
+  width: 10px;
+  height: 10px;
+  background: #fff;
+  border: 2px solid #333;
+}
+
+.react-flow__controls {
+  background: #2a2a2a;
+  border: 1px solid #444;
+  border-radius: 6px;
+}
+
+.react-flow__controls-button {
+  background: #2a2a2a;
+  border-bottom: 1px solid #444;
+  color: #fff;
+}
+
+.react-flow__controls-button:hover {
+  background: #3a3a3a;
+}
+
+.react-flow__minimap {
+  background: #2a2a2a;
+  border: 1px solid #444;
+  border-radius: 6px;
+}
+
+.react-flow__attribution {
+  background: rgba(42, 42, 42, 0.8);
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 10px;
+}
